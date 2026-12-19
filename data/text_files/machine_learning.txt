@@ -1,0 +1,10 @@
+1. Machine Learning is a subset of Artificial Intelligence focused on learning from data.
+2. Instead of following rigid rules, ML models identify patterns to make predictions or decisions.
+3. Supervised learning uses labelled datasets to train models for classification and regression.
+4. Unsupervised learning finds hidden structures or clusters in unlabelled data.
+5. Reinforcement learning trains agents to make decisions through rewards and penalties.
+6. Data preprocessing and cleaning are critical steps before training any ML model.
+7. Common algorithms include Linear Regression, Decision Trees, and Neural Networks.
+8. Model performance is evaluated using metrics like accuracy, precision, recall, and RMSE.
+9. Overfitting happens when a model memorises training data and fails to generalise to new data.
+10. Popular Python libraries for ML include Scikit-learn, TensorFlow, and PyTorch.
