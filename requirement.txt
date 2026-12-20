@@ -3,3 +3,6 @@ langchain-core
 langchain-community
 pypdf
 PyMuPDF
+sentence_transformers
+faiss-cpu
+chromadb
